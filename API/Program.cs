@@ -147,3 +147,6 @@ app.MapTicketsMinimal();
 app.MapEtiquetas();
 
 app.Run();
+
+// Permite que WebApplicationFactory<Program> en Pruebas.Integracion referencie el punto de entrada del API.
+public partial class Program { }
